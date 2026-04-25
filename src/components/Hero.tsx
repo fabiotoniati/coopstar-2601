@@ -37,7 +37,7 @@ export default function Hero() {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="text-lg md:text-xl text-slate-600 max-w-lg mb-10"
             >
-              Há mais de 9 anos no mercado, somos especialistas em moto frete e soluções logísticas, funcionando 24 horas todos os dias.
+              Há mais de 12 anos no mercado, somos especialistas em moto frete e soluções logísticas, funcionando 24 horas todos os dias.
             </motion.p>
 
             <motion.div 

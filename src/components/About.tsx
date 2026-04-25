@@ -22,7 +22,7 @@ export default function About() {
             <div className="w-20 h-1.5 bg-[var(--color-brand-primary)] rounded-full"></div>
             
             <p className="text-lg text-slate-600 leading-relaxed">
-              A Coopstar Express é uma empresa especializada no serviço de entregas e coletas, atuando com destaque no mercado há mais de nove anos. 
+              A Coopstar Express é uma empresa especializada no serviço de entregas e coletas, atuando com destaque no mercado há mais de doze anos. 
             </p>
             <p className="text-lg text-slate-600 leading-relaxed">
               Desempenhamos uma função fundamental: <strong className="text-slate-800">Agilizar os processos da sua empresa.</strong> Seja com entregas de documentos ou pequenos volumes, nosso objetivo é oferecer serviços rápidos, precisos e com o melhor custo-benefício.
